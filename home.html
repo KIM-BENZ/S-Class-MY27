@@ -12,27 +12,13 @@
   <meta property="og:image" content="https://homanhan-glitch.github.io/benzdream-approach/MY27_SClass_OG.jpg">
   <meta property="og:site_name" content="BenzDream · 벤츠 전시장">
 
-  <!-- Google Analytics (GA4) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-7T2ECBWN0K"></script>
+  <!-- Google tag (gtag.js) - 방문자 집계 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-M730ZRTQNP"></script>
   <script>
-    const BLOCKED_IPS = ["59.7.219.188"];
-    fetch("https://api.ipify.org?format=json")
-      .then(r => r.json())
-      .then(d => {
-        if (BLOCKED_IPS.includes(d.ip)) return;
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag("js", new Date());
-        gtag("config", "G-7T2ECBWN0K");
-        gtag("config", "G-M730ZRTQNP");
-      })
-      .catch(() => {
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag("js", new Date());
-        gtag("config", "G-7T2ECBWN0K");
-        gtag("config", "G-M730ZRTQNP");
-      });
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-M730ZRTQNP');
   </script>
 
   <style>
